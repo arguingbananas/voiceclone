@@ -1,0 +1,14 @@
+TTS
+torch
+soundfile
+numpy
+pydub
+gTTS
+sounddevice
+pytest
+
+# Recommended for high-quality training
+librosa
+scikit-learn
+onnxruntime
+torchmetrics

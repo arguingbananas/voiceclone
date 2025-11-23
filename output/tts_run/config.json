@@ -1,0 +1,19 @@
+{
+  "run_name": "tts_run",
+  "output_path": "/home/dcohan/Code/voiceclone/output/tts_run",
+  "model": "vits",
+  "eval_split_size": 1.0,
+  "eval_split_max_size": 1,
+  "audio": {
+    "sample_rate": 22050,
+    "num_mels": 80
+  },
+  "datasets": [
+    {
+      "name": "custom",
+      "formatter": "coqui",
+      "path": "/home/dcohan/Code/voiceclone/data",
+      "meta_file_train": "metadata.csv"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+__pycache__/
+.venv/
+# Python and env
+__pycache__/
+.venv/
+
+# Audio artifacts (do NOT commit raw/processed audio)
+*.wav
+*.mp3
+*.flac
+*.ogg
+
+# Project-specific audio folders
+data/raw/
+data/wavs/
+data/recordings/
+data/**/*.wav
+
+# Output audio
+output/*.wav
+output/**/*.wav
+
+# Model artifacts and checkpoints
+*.pt
+*.pth
+
+# Temporary and cache
+*.cache
+cache/
+tmp/
+/.mypy_cache/
+.pytest_cache/

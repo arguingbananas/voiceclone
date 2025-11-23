@@ -1,0 +1,30 @@
+name: voiceclone-coqui-gpu
+channels:
+  - nvidia
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=11.8  # CUDA runtime (matches many GPU-enabled wheels)
+  - ffmpeg             # used by pydub and audio tooling
+  - pip:
+    - TTS               # Coqui TTS (trainer + synth)
+    - librosa
+    - numba
+    - scipy
+    - soundfile
+    - pydub
+    - numpy
+    - scikit-learn
+    - gTTS
+    - sounddevice
+    - pytest
+    - onnxruntime-gpu
+    - ctranslate2
+    - faster-whisper
+    - torchmetrics
